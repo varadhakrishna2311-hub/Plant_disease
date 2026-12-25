@@ -1,0 +1,27 @@
+0 Apple scab
+1 Apple black rot
+2 Cedar apple rust
+3 Healthy
+4 Cherry powdery mildew
+5 Corn gray leaf spot
+6 Corn common rust
+7 Corn northern leaf blight
+8 Grape black rot
+9 Grape balck measles
+10 Grape leaf blight 
+11 Orange cirtus greening
+12 Prach bacterial spot
+13 Bell pepper bacterial spot
+14 Bell pepper early blight
+15 Potato late blight
+16 Squash powdery mildew
+17 Strawberry leaf scorch
+18 Tomato bacterial spot
+19 Tomato early blight
+20 Tomato late blight
+21 Tomato leaf mold
+22 Tomato septoria leaf spot
+23 Tomato spider mites
+24 Tomato target spot
+25 Tomato mosaic virus
+26 Tomato yellow leaf curl virus
